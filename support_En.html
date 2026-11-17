@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support -Japanese Vocabulary App Minda_Jp</title>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #008080;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Roboto, Helvetica, Arial, sans-serif;
+            color: #333;
+        }
+
+        /* ページ全体 */
+        .page-wrapper {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* 中央の白レイヤー */
+        .middle-white-layer {
+            width: 100%;
+            max-width: 960px;
+            background-color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        /* 赤レイヤー */
+        .red-container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #ff6347;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 16px 40px 16px;
+            box-sizing: border-box;
+            flex-grow: 1;
+            min-height: 100vh;
+        }
+
+        /* 上部タイトル */
+        .top-title {
+            color: #ffffff;
+            font-size: 32px;
+            font-weight: bold;
+            margin: 15px 0 25px 0;
+            letter-spacing: 1px;
+        }
+
+        /* 白い本文カード */
+        .white-card {
+            width: 100%;
+            max-width: 800px;
+            background-color: #ffffff;
+            border: 3px solid #000000;
+            border-radius: 16px;
+            padding: 40px 30px;
+            box-sizing: border-box;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        /* メイン見出し */
+        h1 {
+            font-size: 22px;
+            text-align: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 15px;
+            margin-top: 0;
+            margin-bottom: 25px;
+        }
+
+        /* セクション見出し */
+        h2 {
+            font-size: 16px;
+            margin-top: 35px;
+            margin-bottom: 10px;
+            padding-left: 10px;
+            border-left: 4px solid #2b7de9;
+        }
+
+        /* 本文 */
+        p, li {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 12px;
+        }
+
+        /* リスト */
+        ul {
+            margin-top: 5px;
+            margin-bottom: 15px;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* メールアドレス */
+        .email {
+            display: inline-block;
+            font-size: 15px;
+            font-weight: bold;
+            color: #2b7de9;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .email:hover {
+            text-decoration: underline;
+        }
+
+        /* 開発者情報 */
+        .app-info {
+            background-color: #f5f5f5;
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin-top: 15px;
+        }
+
+        .app-info p {
+            margin: 4px 0;
+        }
+
+        /* プライバシーポリシー */
+        .privacy-link {
+            display: inline-block;
+            margin-top: 5px;
+            color: #2b7de9;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .privacy-link:hover {
+            text-decoration: underline;
+        }
+
+        /* 注意書き */
+        .notice {
+            margin-top: 35px;
+            padding: 15px;
+            background-color: #f7f7f7;
+            border-radius: 8px;
+        }
+
+        /* フッター */
+        .footer {
+            margin-top: 35px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        /* モバイル対応 */
+        @media (max-width: 600px) {
+
+            .red-container {
+                padding: 20px 8px 30px 8px;
+            }
+
+            .white-card {
+                padding: 20px 16px;
+                border-width: 2px;
+                border-radius: 12px;
+            }
+
+            .top-title {
+                font-size: 26px;
+                margin: 10px 0 15px 0;
+            }
+
+            h1 {
+                font-size: 20px;
+                padding-bottom: 12px;
+                margin-bottom: 20px;
+            }
+
+            h2 {
+                font-size: 15px;
+                margin-top: 30px;
+            }
+
+            p, li {
+                font-size: 14px;
+            }
+
+            .email {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page-wrapper">
+
+        <!-- 中央の白レイヤー -->
+        <div class="middle-white-layer">
+
+            <!-- 赤レイヤー -->
+            <div class="red-container">
+
+                <!-- 上部タイトル -->
+                <div class="top-title">Minda_Jp</div>
+
+                <!-- 黒枠白カード -->
+                <div class="white-card">
+
+                    <h1>Minda_Jp Support</h1>
+
+                    <!-- Inquiry -->
+                    <h2>Inquiry </h2>
+
+                    <p>
+                        Thank you for using Minda_Jp.<br>
+If you have any questions, wish to report an issue, or would like to share feedback or requests regarding the app, please contact us at the email address below.
+                    </p>
+
+                    <h2>Email address</h2>
+
+                    <p>
+                        <a class="email"
+                           href="mailto:aizawa104ko1@gmail.com">
+                            aizawa104ko1@gmail.com
+                        </a>
+                    </p>
+
+                    <div class="app-info">
+                        <p><strong>Developer：</strong>Aizawa Kouichi</p>
+                        <p><strong>App name：</strong>Minda_Jp</p>
+                    </div>
+
+
+                    <!-- Guidelines for Inquiries -->
+                    <h2>Guidelines for Inquiries</h2>
+
+                    <p>
+                        When contacting us regarding an issue, please provide the following information, to the extent possible.
+                    </p>
+
+                    <ul>
+                        <li>Details of the issue that occurred</li>
+                        <li>The operation or procedure during which the issue occurred</li>
+                        <li>Model of the iPhone or iPad being used</li>
+                        <li>iOS or iPadOS version</li>
+                        <li>Minda_Jp version</li>
+                    </ul>
+
+                    <p>
+                        The information provided will be used to investigate the issue and to provide support.
+                    </p>
+
+
+                    <!-- Comments and Requests-->
+                    <h2>Comments and Requests</h2>
+
+                    <p>
+                        You can also send feedback regarding Minda_Jp’s features, or requests for new features, to the email address mentioned above.
+                    </p>
+
+                    <p>
+                        We will use this as a reference for future app improvements.
+                    </p>
+
+
+                    <!-- About the app -->
+                    <h2>About the app</h2>
+
+                    <p>
+                        Minda_Jp is a Japanese vocabulary app that allows you to learn Japanese words together with related terms.
+                    </p>
+
+                    <p>
+It is designed to help you learn English vocabulary more efficiently by leveraging related information, such as word families, synonyms, and antonyms.
+                    </p>
+
+
+                    <!-- Privacy Policy -->
+                    <h2>Privacy Policy</h2>
+
+                    <p>
+                       Please refer to the following privacy policy regarding the handling of personal information and data at Minda_Jp.
+                    </p>
+
+                    <p>
+                        <a class="privacy-link"
+                           href="https://aizawa104ko1.github.io/privacy.html"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Privacy Policy
+                        </a>
+                    </p>
+
+
+                    <!--Please note -->
+                    <div class="notice">
+
+                        <h2 style="margin-top: 0;">Please note</h2>
+
+                        <p>
+                            Depending on the nature of your inquiry, it may take some time for us to provide a response.
+Please also be aware that we may not be able to accommodate every request.
+                        </p>
+
+                    </div>
+
+
+                    <!-- フッター -->
+                    <div class="footer">
+                        © 2026 Aizawa Kouichi<br>
+                        Minda_Jp
+                    </div>
+
+                </div>
+                <!-- /white-card -->
+
+            </div>
+            <!-- /red-container -->
+
+        </div>
+        <!-- /middle-white-layer -->
+
+    </div>
+    <!-- /page-wrapper -->
+
+</body>
+</html>

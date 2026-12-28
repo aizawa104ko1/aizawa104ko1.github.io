@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support — ColorSwatcher coloro</title>
+<style>
+:root{
+  --ivory:#f4f1ea;        /* light ivory background */
+  --paper:#faf8f2;
+  --ink:#1a1714;          /* black text */
+  --muted:#6f665b;
+  --line:#ddd4c4;
+  --caramel:#bc611e;      /* accent */
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);
+  font-family:Georgia,'Times New Roman',Times,serif;line-height:1.75}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  padding:24px 6vw;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.14em}
+.brand{font-weight:bold}
+.brand::before{content:"";display:inline-block;width:12px;height:12px;
+  background:var(--caramel);margin-right:12px}
+header nav a{color:var(--muted);text-decoration:none;margin-left:28px}
+header nav a:hover{color:var(--caramel)}
+main{max-width:880px;margin:0 auto;padding:76px 6vw 100px}
+.eyebrow{color:var(--muted);letter-spacing:.2em;font-size:13px;text-transform:lowercase}
+.eyebrow::before{content:"";display:inline-block;width:11px;height:11px;
+  background:var(--caramel);margin-right:12px}
+h1{font-size:clamp(40px,7vw,66px);line-height:1.22;margin:18px 0 26px;font-weight:bold}
+h1::after{content:"";display:block;width:72px;height:5px;background:var(--caramel);margin-top:26px}
+h2{font-size:27px;margin:58px 0 12px}
+h3{font-size:20px;margin:36px 0 8px}
+p,li{font-size:17px}
+.muted{color:var(--muted)}
+.strip{display:flex;height:14px;margin:46px 0;border-radius:7px;overflow:hidden}
+.strip div{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:28px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--paper)}
+.card h3{margin-top:0}
+.card h3::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--caramel);margin-right:10px}
+.mark{background:#f0ddc4;padding:0 6px;border-radius:4px}
+a{color:var(--caramel)}
+footer{border-top:1px solid var(--line);padding:28px 6vw;color:var(--muted);font-size:14px}
+</style></head><body>
+<header><span class="brand">ColorSwatcher coloro</span>
+<nav><a href="index.html">Marketing</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<main>
+<p class="eyebrow">support</p>
+<h1>Support</h1>
+<p>For questions or bug reports about ColorSwatcher coloro, please contact us at the address below.</p>
+<p>Contact: <a href="mailto:aizawa104ko1@gmail.com">aizawa104ko1@gmail.com</a></p>
+<h2>Frequently Asked Questions</h2>
+<h3>How do I analyze a color in a photo?</h3>
+<p>Open a photo in Color Search Mode and tap the color you want to examine.
+The app shows its HEX, RGB, and HSL values, together with the color ratio of the whole image.</p>
+<h3>Where can I see the color codes?</h3>
+<p>Select a color in Color Swatch Mode. Its name is shown together with the
+RGB, HSL, and HEX codes.</p>
+<h3>How many colors are registered?</h3>
+<p>The app contains 1,000 registered colors, so you can match even subtle
+differences in shade.</p>
+<h2>When Reporting a Problem</h2>
+<p>Please include your device model, OS version, and the steps that led to the problem.
+This helps us reproduce and fix the issue.</p>
+</main>
+<footer>© 2026 AIZAWA KOICHI — <a href="index.html">Marketing</a> / <a href="privacy.html">Privacy Policy</a></footer>
+</body></html>

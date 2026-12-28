@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ColorSwatcher coloro — Keep colors simple and refined.</title>
+<style>
+:root{
+  --ivory:#f4f1ea;        /* light ivory background */
+  --paper:#faf8f2;
+  --ink:#1a1714;          /* black text */
+  --muted:#6f665b;
+  --line:#ddd4c4;
+  --caramel:#bc611e;      /* accent */
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);
+  font-family:Georgia,'Times New Roman',Times,serif;line-height:1.75}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;
+  padding:24px 6vw;border-bottom:1px solid var(--line);font-size:14px;letter-spacing:.14em}
+.brand{font-weight:bold}
+.brand::before{content:"";display:inline-block;width:12px;height:12px;
+  background:var(--caramel);margin-right:12px}
+header nav a{color:var(--muted);text-decoration:none;margin-left:28px}
+header nav a:hover{color:var(--caramel)}
+main{max-width:880px;margin:0 auto;padding:76px 6vw 100px}
+.eyebrow{color:var(--muted);letter-spacing:.2em;font-size:13px;text-transform:lowercase}
+.eyebrow::before{content:"";display:inline-block;width:11px;height:11px;
+  background:var(--caramel);margin-right:12px}
+h1{font-size:clamp(40px,7vw,66px);line-height:1.22;margin:18px 0 26px;font-weight:bold}
+h1::after{content:"";display:block;width:72px;height:5px;background:var(--caramel);margin-top:26px}
+h2{font-size:27px;margin:58px 0 12px}
+h3{font-size:20px;margin:36px 0 8px}
+p,li{font-size:17px}
+.muted{color:var(--muted)}
+.strip{display:flex;height:14px;margin:46px 0;border-radius:7px;overflow:hidden}
+.strip div{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:28px}
+.card{border:1px solid var(--line);border-radius:16px;padding:28px;background:var(--paper)}
+.card h3{margin-top:0}
+.card h3::before{content:"";display:inline-block;width:10px;height:10px;
+  background:var(--caramel);margin-right:10px}
+.mark{background:#f0ddc4;padding:0 6px;border-radius:4px}
+a{color:var(--caramel)}
+footer{border-top:1px solid var(--line);padding:28px 6vw;color:var(--muted);font-size:14px}
+</style></head><body>
+<header><span class="brand">ColorSwatcher coloro</span>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav></header>
+<main>
+<p class="eyebrow">color swatch mode / color search mode</p>
+<h1>Keep colors<br>simple and refined.</h1>
+<p>A color is hard to judge when it is shown small. ColorSwatcher coloro displays each color
+across a large surface, so you can compare it with fabric, paper, walls, and furniture
+at a glance — and find the exact shade you are looking for among 1,000 registered colors.</p>
+<div class="strip">
+<div style="background:#bc611e"></div><div style="background:#00ac97"></div>
+<div style="background:#e03e28"></div><div style="background:#233ea8"></div>
+<div style="background:#d0a653"></div></div>
+<div class="cards">
+<section class="card"><h3>Color Swatch Mode</h3>
+<p>1,000 colors, ready for every scene. Browse each color on a large surface,
+with its name and RGB, HSL, and HEX codes — ready to use in design and production.</p></section>
+<section class="card"><h3>Color Search Mode</h3>
+<p>Analyze any color with a simple tap. Open a photo, tap the color you are curious
+about, and see its HEX, RGB, and HSL values, together with the color ratio of the whole image.</p></section>
+</div>
+<h2>Made for</h2>
+<ul>
+<li>Matching fabric, thread, and materials</li>
+<li>Choosing colors for interiors, wallpaper, and furniture</li>
+<li>Analyzing the palette of a poster or photograph</li>
+<li>Checking color codes while you design</li>
+</ul>
+<h2>Download</h2>
+<p><a href="https://apps.apple.com/app/id6853047926"
+style="display:inline-block;background:#bc611e;color:#faf8f2;text-decoration:none;
+padding:14px 34px;border-radius:999px;font-size:18px;letter-spacing:.04em">
+Download on the App Store</a></p>
+</main>
+<footer>© 2026 AIZAWA KOICHI — <a href="support.html">Support</a> / <a href="privacy.html">Privacy Policy</a></footer>
+</body></html>
